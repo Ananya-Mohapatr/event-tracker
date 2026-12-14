@@ -1,0 +1,9 @@
+{
+  "name": "Event Tracker",
+  "short_name": "EventTracker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#1f4e79",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

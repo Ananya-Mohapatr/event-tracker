@@ -1,0 +1,14 @@
+{
+  "name": "event-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Event Management & Budget Tracking System",
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix client run build",
+    "start": "node server/src/index.js",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "test": "npm --prefix server test"
+  }
+}
